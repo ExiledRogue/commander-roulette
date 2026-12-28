@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Commander Roulette</title>
+    <meta
+      name="description"
+      content="Roll a colour identity and an EDHREC tag for your next Commander deck. Play solo or challenge your pod."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="sky"></div>
+    <header>
+      <b><span>✧</span> Commander Roulette</b>
+      <nav>
+        <button id="history">◷ <i>History</i></button
+        ><button id="audio">Sound off</button>
+      </nav>
+    </header>
+    <main>
+      <div class="tabs">
+        <button id="solo">Solo</button><button id="group">Group</button
+        ><button id="daily">☼ Daily</button>
+      </div>
+      <form id="party" hidden>
+        <label
+          >Format<select id="format">
+            <option value="free">Free-for-all</option>
+            <option value="theme">Shared theme</option>
+            <option value="colours">Shared colours</option>
+            <option value="mirror">Mirror challenge</option>
+          </select></label
+        ><label
+          >Players<select id="size">
+            <option>2</option>
+            <option>3</option>
+            <option selected>4</option>
+            <option>5</option>
+            <option>6</option>
+          </select></label
+        >
+        <div id="players"></div>
+      </form>
+      <div id="tools">
+        <select aria-label="Difficulty" id="mode">
+          <option>Random</option>
+          <option>Accessible</option>
+          <option>Chaos</option></select
+        ><button id="filters">☷ Filters</button>
+      </div>
+      <div id="subtitle"></div>
+      <section id="results" aria-live="polite"></section>
+      <p id="error" role="alert"></p>
+      <button id="roll" class="gold" disabled>Loading…</button>
+      <div id="share" hidden>
+        <button id="copy">Copy for Discord</button
+        ><button id="url">Copy link</button
+        ><button id="save">☆ Favourite</button>
+      </div>
+      <div id="notice" role="status"></div>
+      <footer>
+        Tag data from <a href="https://edhrec.com/tags">EDHREC</a> ·
+        <span id="stamp"></span><br />Independent fan project · Choose your own
+        commander
+      </footer>
+    </main>
+    <dialog id="settings">
+      <button class="close" aria-label="Close">×</button>
+      <h2>Roll settings</h2>
+      <label
+        >Tag category<select id="type">
+          <option value="">All tags</option>
+          <option>Theme</option>
+          <option>Typal</option>
+        </select></label
+      >
+      <label
+        >Rerolls per player<select id="limit">
+          <option value="">Unlimited</option>
+          <option>0</option>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option>5</option>
+        </select></label
+      >
+      <h3>Number of colours</h3>
+      <div id="sizes"></div>
+      <details>
+        <summary>Colour identities</summary>
+        <div id="ids"></div>
+      </details>
+      <details>
+        <summary>Exclude tags</summary>
+        <input id="search" placeholder="Search tags" aria-label="Search tags" />
+        <div id="tags"></div>
+      </details>
+      <p>
+        Random includes every pair. Accessible needs 100+ decks. Chaos needs
+        0–99 recorded decks. Unknown counts only appear in Random.
+      </p>
+      <button id="reset">Reset</button
+      ><button id="apply" class="gold">Apply & start fresh</button>
+    </dialog>
+    <dialog id="past">
+      <button class="close" aria-label="Close">×</button>
+      <h2>Your rolls</h2>
+      <div id="saved"></div>
+    </dialog>
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>
