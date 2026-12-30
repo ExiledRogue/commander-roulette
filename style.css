@@ -409,3 +409,149 @@ article:before {
   top: 0;
   transform: translate(-50%, -27%);
 }
+.modes,
+#deckTools {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.modes button {
+  font: 18px Georgia;
+  border-radius: 24px;
+}
+.modes .active {
+  background: linear-gradient(#334344, #192832);
+  box-shadow: inset 0 0 0 3px #10212b;
+}
+#deckTools label,
+#party label {
+  color: #e8c68a;
+}
+#deckTools select,
+#party select {
+  color: var(--ink);
+  margin-left: 6px;
+}
+#stage {
+  margin: 22px auto 12px;
+}
+.dial {
+  position: relative;
+  width: min(470px, 88vw, 54vh);
+  aspect-ratio: 1;
+  margin: auto;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: radial-gradient(circle, #204953, #10212b);
+  box-shadow:
+    0 0 0 2px #ffe2aa,
+    0 0 0 7px #10212b,
+    0 0 0 8px #ac8951,
+    0 0 50px #6cd9ca35;
+}
+.dial:after {
+  content: "";
+  position: absolute;
+  top: -14px;
+  width: 28px;
+  height: 38px;
+  clip-path: polygon(50% 100%, 0 20%, 50% 0, 100% 20%);
+  background: linear-gradient(90deg, #b37c30, #fff6c8, #ddab57);
+}
+#wheel,
+.hub {
+  grid-area: 1/1;
+  width: 100%;
+}
+.hub {
+  z-index: 1;
+  width: 34%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: radial-gradient(#264751, #071622);
+  border: 2px solid var(--gold);
+  box-shadow:
+    0 0 0 5px #091a22,
+    0 0 0 6px #c69954;
+  font: clamp(14px, 4vw, 23px) Georgia;
+}
+.hub small {
+  font: bold clamp(9px, 2.5vw, 11px) system-ui;
+  color: var(--gold);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.hub strong {
+  max-width: 90%;
+  overflow-wrap: anywhere;
+  font-weight: 400;
+  line-height: 1.05;
+}
+#call {
+  margin: 22px auto 10px;
+  color: var(--gold);
+  font: 19px Georgia;
+  overflow-wrap: anywhere;
+}
+.winner {
+  padding: 0 0 22px;
+}
+.winner img {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+  display: block;
+  mask-image: linear-gradient(black 65%, transparent);
+}
+.winner .caption {
+  margin: 12px 18px;
+  overflow-wrap: anywhere;
+}
+.winner .mana {
+  margin: 12px auto;
+}
+#results .winner .mana span {
+  width: 29px;
+  font-size: 16px;
+}
+.winner h2 {
+  font-size: 28px;
+  padding: 0 16px;
+}
+.winner p {
+  margin: 5px auto 15px;
+}
+.winner button {
+  margin-left: 14px;
+  font-size: 14px;
+}
+@media (max-width: 550px) {
+  .modes {
+    gap: 5px;
+  }
+  .modes button {
+    font-size: 15px;
+    padding: 10px;
+  }
+  #players input {
+    width: 43vw;
+  }
+  #deckTools {
+    gap: 8px;
+    font-size: 13px;
+  }
+  #deckTools select {
+    display: block;
+    padding: 9px 6px;
+    margin: 4px 0;
+  }
+}

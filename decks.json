@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "bovYDFubC0mszSIZuwjVTA",
+    "name": "Niv-Mizzet",
+    "tag": "Ravnica Town Hall",
+    "mana": "WUBRG",
+    "bracket": 2,
+    "commander": "Niv-Mizzet",
+    "art": "32a8fda6-8614-45cd-879c-0cb7fa29647e",
+    "illustration": "Niv-Mizzet, Guildpact"
+  },
+  {
+    "id": "5gXQ9sQyGkuyopF6e_O4lQ",
+    "name": "Oskar",
+    "tag": "Dumpster Diving",
+    "mana": "UB",
+    "bracket": 2,
+    "commander": "Oskar",
+    "art": "ed87e25f-9dad-4858-92bc-e859fd2be2a4",
+    "illustration": "Oskar, Rubbish Reclaimer"
+  },
+  {
+    "id": "pqmNiP3CpEGgh0xdaaMYtg",
+    "name": "Jolly Balloon Man",
+    "tag": "Inflatable Infinity",
+    "mana": "WR",
+    "bracket": 4,
+    "commander": "Jolly Balloon Man",
+    "art": "a3c4e2e0-1c0e-475d-a0f4-1be4216c2bad",
+    "illustration": "The Jolly Balloon Man"
+  },
+  {
+    "id": "Cj_pp4WH2EueTzNJcyOamQ",
+    "name": "Bello",
+    "tag": "One Raccoon's Trash",
+    "mana": "RG",
+    "bracket": 3,
+    "commander": "Bello",
+    "art": "31e4b7a1-b377-49d2-a92e-4bcb0db35f16",
+    "illustration": "Bello, Bard of the Brambles"
+  },
+  {
+    "id": "09VeFrO6akGMcTDlXbAAJg",
+    "name": "Thalia & Gitrog",
+    "tag": "Innistrad Alliance",
+    "mana": "WBG",
+    "bracket": 3,
+    "commander": "Thalia & Gitrog",
+    "art": "8d7ff937-de92-445f-976c-726fef5c91cc",
+    "illustration": "Thalia and The Gitrog Monster"
+  },
+  {
+    "id": "oDoYx0NNREO4JjfrcusGAQ",
+    "name": "Tannuk Landfall",
+    "tag": "Crash Landing",
+    "mana": "RG",
+    "bracket": 2,
+    "commander": "Tannuk",
+    "art": "52498b7b-0389-4e7b-b29f-7ac86aab9229",
+    "illustration": "Tannuk, Memorial Ensign"
+  },
+  {
+    "id": "T2X1ZzX4XUOUHOJI-eUASQ",
+    "name": "Hazezon",
+    "tag": "Just Deserts",
+    "mana": "WRG",
+    "bracket": 3,
+    "commander": "Hazezon",
+    "art": "37dd84b4-0b8d-4303-8405-45e2c144f691",
+    "illustration": "Hazezon, Shaper of Sand"
+  },
+  {
+    "id": "wVHICOHntkSo5vGqfWKXUw",
+    "name": "Szarel",
+    "tag": "Invasive Species",
+    "mana": "BRG",
+    "bracket": 3,
+    "commander": "Szarel",
+    "art": "89b61123-b10f-4bcf-b5f9-1f302f9b22d1",
+    "illustration": "Szarel, Genesis Shepherd"
+  },
+  {
+    "id": "LNLJDlqo8k-k0-VRWPzGGw",
+    "name": "Goramou",
+    "tag": "Friends Close, Anemones Closer",
+    "mana": "RG",
+    "bracket": 3,
+    "commander": "Goramou",
+    "art": "85960e36-fe7b-4ec2-8e97-bcb41966a3f7",
+    "illustration": "Goramou the Coral-Taken"
+  },
+  {
+    "id": "xYtnYUL1sU2jt0Ta1LmjUw",
+    "name": "Kimahri",
+    "tag": "Identity Theft is Not a Joke, Kim",
+    "mana": "UG",
+    "bracket": 2,
+    "commander": "Kimahri",
+    "art": "42006bd4-f6f0-4638-a50e-46d9d7a54b6e",
+    "illustration": "Kimahri, Valiant Guardian"
+  },
+  {
+    "id": "ymR4Fk5Cu026xTaosDEXxg",
+    "name": "Anzrag",
+    "tag": "Swole Mole",
+    "mana": "RG",
+    "bracket": 2,
+    "commander": "Anzrag",
+    "art": "70e9d8b8-4b32-4414-b32f-1f47523239c5",
+    "illustration": "Anzrag, the Quake-Mole"
+  },
+  {
+    "id": "u1eiupzS8ka64-lorcXq3A",
+    "name": "Meren",
+    "tag": "The Rot Garden",
+    "mana": "BG",
+    "bracket": 4,
+    "commander": "Meren",
+    "art": "508b1442-bf2c-4ad6-9bcf-bd894e081ab6",
+    "illustration": "Meren of Clan Nel Toth"
+  },
+  {
+    "id": "wN0b3iK_hUqFIEnkt4s5LQ",
+    "name": "Hakbal",
+    "tag": "Hollow Earth Hunters",
+    "mana": "UG",
+    "bracket": 4,
+    "commander": "Hakbal",
+    "art": "e738e675-4fd1-4bc3-97f5-71d0e2fc3f2e",
+    "illustration": "Hakbal of the Surging Soul"
+  },
+  {
+    "id": "kJmHiqjOUEePVgxR2TB04w",
+    "name": "Dyadrine",
+    "tag": "Syntheic Sentience",
+    "mana": "WG",
+    "bracket": 2,
+    "commander": "Dyadrine",
+    "art": "994ca692-7138-4dcb-bf46-5da530f86036",
+    "illustration": "Dyadrine, Synthesis Amalgam"
+  },
+  {
+    "id": "f5l2rjA140CvZ8URNaAgxw",
+    "name": "Lathril",
+    "tag": "Skemfar's Blade",
+    "mana": "BG",
+    "bracket": 3,
+    "commander": "Lathril",
+    "art": "8d4e5480-a287-4a25-b855-a26dae555b1c",
+    "illustration": "Lathril, Blade of the Elves"
+  },
+  {
+    "id": "a2EAV-Xkz0SgDHKdQ7Gg5A",
+    "name": "Sefris",
+    "tag": "Dungeon Crawler",
+    "mana": "WUB",
+    "bracket": 3,
+    "commander": "Sefris",
+    "art": "d30255f6-e058-476a-b377-2ee4c9178ed1",
+    "illustration": "Sefris of the Hidden Ways"
+  },
+  {
+    "id": "MQwt80bRY0iO2rtfDfm1Kw",
+    "name": "Raffine",
+    "tag": "Prophetic Visions",
+    "mana": "WUB",
+    "bracket": 3,
+    "commander": "Raffine",
+    "art": "716a44b4-f6b0-4f14-a270-6442aed3251f",
+    "illustration": "Raffine, Scheming Seer"
+  },
+  {
+    "id": "VTVVTgDP3kOSWsZH3Zmd0Q",
+    "name": "Chiss-Goria",
+    "tag": "Maximum Meltdown",
+    "mana": "R",
+    "bracket": 3,
+    "commander": "Chiss-Goria",
+    "art": "923eb713-c955-4e12-8a8f-df3b4b361487",
+    "illustration": "Chiss-Goria, Forge Tyrant"
+  },
+  {
+    "id": "hP0z_zZvxUO0IM02rQYptw",
+    "name": "Brago",
+    "tag": "Blink and You'll Miss It",
+    "mana": "WU",
+    "bracket": 4,
+    "commander": "Brago",
+    "art": "0ac3fb08-741a-49e5-9fae-b26819677d24",
+    "illustration": "Brago, King Eternal"
+  },
+  {
+    "id": "jI2xeHLYKkG1Y1Q1hGDMaQ",
+    "name": "Obeka",
+    "tag": "Undercity Empress",
+    "mana": "UBR",
+    "bracket": 3,
+    "commander": "Obeka",
+    "art": "03415c42-086e-4a2e-9be8-5cdcde83f134",
+    "illustration": "Obeka, Splitter of Seconds"
+  },
+  {
+    "id": "6R3UcMlBLk-KQmLfUkCKvA",
+    "name": "Ojer Axonil",
+    "tag": "Scorched Earth",
+    "mana": "R",
+    "bracket": 3,
+    "commander": "Ojer Axonil",
+    "art": "50f8e2b6-98c7-4f28-bb39-e1fbe841f1ee",
+    "illustration": "Ojer Axonil, Deepest Might // Temple of Power"
+  },
+  {
+    "id": "Nms_z7ZxxES0kT-IitNcbQ",
+    "name": "Ghyrson Starn",
+    "tag": "Triple Threat",
+    "mana": "UR",
+    "bracket": 4,
+    "commander": "Ghyrson Starn",
+    "art": "fa7349d9-c82f-4cf8-a852-92168d1f4966",
+    "illustration": "Ghyrson Starn, Kelermorph"
+  },
+  {
+    "id": "h2dRiCOkLUexP1dQD1-xNg",
+    "name": "Voja",
+    "tag": "Ravnica Wildlands",
+    "mana": "WRG",
+    "bracket": 4,
+    "commander": "Voja",
+    "art": "bfa1bd2f-25bd-4fbd-877b-cef00ab7f92f",
+    "illustration": "Voja, Jaws of the Conclave"
+  },
+  {
+    "id": "PKPfffW7OUOcYRqQTPas3g",
+    "name": "Magus Lucea Kane",
+    "tag": "Tyranid Hive",
+    "mana": "URG",
+    "bracket": 3,
+    "commander": "Magus Lucea Kane",
+    "art": "4f86e7cc-2b6e-49d0-964e-bba0c51cc11d",
+    "illustration": "Magus Lucea Kane"
+  },
+  {
+    "id": "oSTHqTnwjUK1XThRdKoHkw",
+    "name": "Ezuri",
+    "tag": "Compleation Claw",
+    "mana": "UG",
+    "bracket": 4,
+    "commander": "Ezuri",
+    "art": "6bf721b0-2b5a-4085-b50c-89cbe7420673",
+    "illustration": "Ezuri, Claw of Progress"
+  },
+  {
+    "id": "ZPIIibGG2EOsKDvig-zRKw",
+    "name": "Rin & Seri",
+    "tag": "Paw Patrol",
+    "mana": "WRG",
+    "bracket": 4,
+    "commander": "Rin & Seri",
+    "art": "d605c780-a42a-4816-8fb9-63e3114a8246",
+    "illustration": "Rin and Seri, Inseparable"
+  },
+  {
+    "id": "couHiELJi0--ArP77Kxx7g",
+    "name": "Shirei",
+    "tag": "Shizo's Vengeance",
+    "mana": "B",
+    "bracket": 3,
+    "commander": "Shirei",
+    "art": "69848ec1-dba7-419f-a5f9-f934bebeeaa6",
+    "illustration": "Shirei, Shizo's Caretaker"
+  },
+  {
+    "id": "Ey2PAL_pW0aIMmWTRsIbug",
+    "name": "Satoru Umezawa",
+    "tag": "Behind Enemy Lines",
+    "mana": "UB",
+    "bracket": 3,
+    "commander": "Satoru Umezawa",
+    "art": "8887f26d-b097-4fbc-9c48-bdc656409a32",
+    "illustration": "Satoru Umezawa"
+  },
+  {
+    "id": "asvw8mXNmEu3VmtzglQGaA",
+    "name": "Zhulodok",
+    "tag": "Into the Gray",
+    "mana": "C",
+    "bracket": 4,
+    "commander": "Zhulodok",
+    "art": "a015461d-4214-4feb-8b04-519c537759eb",
+    "illustration": "Zhulodok, Void Gorger"
+  },
+  {
+    "id": "g4YRWS_vTU-FNPD9fzp6VQ",
+    "name": "The Gitrog",
+    "tag": "Feed the Frog",
+    "mana": "BG",
+    "bracket": 3,
+    "commander": "The Gitrog",
+    "art": "82512813-8618-483b-a7f0-e6a611d9d487",
+    "illustration": "The Gitrog, Ravenous Ride"
+  },
+  {
+    "id": "KmV3SLgNrEaL20aeAYp4gQ",
+    "name": "Atraxa",
+    "tag": "The Silent Contagion",
+    "mana": "WUBG",
+    "bracket": 3,
+    "commander": "Atraxa",
+    "art": "d0d33d52-3d28-4635-b985-51e126289259",
+    "illustration": "Atraxa, Praetors' Voice"
+  },
+  {
+    "id": "cYRRo0q-gEetozSivzCmMQ",
+    "name": "Magar",
+    "tag": "String Theory",
+    "mana": "BR",
+    "bracket": 4,
+    "commander": "Magar",
+    "art": "a6f2ba13-cd72-4f7a-8443-8e3962f2ac46",
+    "illustration": "Magar of the Magic Strings"
+  },
+  {
+    "id": "td2bAAhY1EmhTlhxcV2lQQ",
+    "name": "Rivaz",
+    "tag": "Dragon's Shadow",
+    "mana": "BR",
+    "bracket": 2,
+    "commander": "Rivaz",
+    "art": "9a47573a-601e-4738-acef-16118289f939",
+    "illustration": "Rivaz of the Claw"
+  },
+  {
+    "id": "XPfTzXrx2UeoEyXWTC90vQ",
+    "name": "Karlov",
+    "tag": "Death, Then Taxes",
+    "mana": "WB",
+    "bracket": 4,
+    "commander": "Karlov",
+    "art": "f7c41011-a9eb-451c-a76d-67d2dcf47c52",
+    "illustration": "Karlov of the Ghost Council"
+  },
+  {
+    "id": "GnxuR5BZDk-DWk_Tg5lNyw",
+    "name": "Yarok",
+    "tag": "Do It Again, I Wasn't Looking",
+    "mana": "UBG",
+    "bracket": 4,
+    "commander": "Yarok",
+    "art": "c08a2da8-3ce7-4e0d-bdb0-81b6cdf3126a",
+    "illustration": "Yarok, the Desecrated"
+  },
+  {
+    "id": "9SSa7E9hHE6_sRsdFlYrsA",
+    "name": "Hylda",
+    "tag": "Absolute Zero",
+    "mana": "WU",
+    "bracket": 2,
+    "commander": "Hylda",
+    "art": "ae9231fd-053d-4b84-a7a8-86063465bc49",
+    "illustration": "Hylda of the Icy Crown"
+  },
+  {
+    "id": "ZDjROopHV0eNs17VYPUllg",
+    "name": "Omnath",
+    "tag": "Taste the Rainbow",
+    "mana": "WURG",
+    "bracket": 2,
+    "commander": "Omnath",
+    "art": "4e4fb50c-a81f-44d3-93c5-fa9a0b37f617",
+    "illustration": "Omnath, Locus of Creation"
+  },
+  {
+    "id": "jcohUTVw9kGquCu2swALFg",
+    "name": "Zurgo",
+    "tag": "Bleeding-Edge Blitz",
+    "mana": "WBR",
+    "bracket": 3,
+    "commander": "Zurgo",
+    "art": "dc8eb325-75c9-4331-830d-3f7d62d77290",
+    "illustration": "Zurgo Stormrender"
+  },
+  {
+    "id": "1TTpBVrTZUaNfgLKrfeKIQ",
+    "name": "Arcades",
+    "tag": "The Best Offense is a Good Defense",
+    "mana": "WUG",
+    "bracket": 3,
+    "commander": "Arcades",
+    "art": "1e90c638-d4b2-4243-bbc4-1cc10516c40f",
+    "illustration": "Arcades, the Strategist"
+  },
+  {
+    "id": "wrNWf9no50aTxsw_LhcDBg",
+    "name": "Judith",
+    "tag": "Carnival of Carnage",
+    "mana": "BR",
+    "bracket": 2,
+    "commander": "Judith",
+    "art": "3eaa19ce-cace-499e-8b23-ef9e56b23700",
+    "illustration": "Judith, Carnage Connoisseur"
+  },
+  {
+    "id": "uYc4sRsOYEe8Q4SO7DEukg",
+    "name": "Azlask",
+    "tag": "Extra-Dimensional Extermination",
+    "mana": "WUBRG",
+    "bracket": 2,
+    "commander": "Azlask",
+    "art": "ced9db11-ba95-4b09-89b6-0b49ffb1fa82",
+    "illustration": "Azlask, the Swelling Scourge"
+  },
+  {
+    "id": "4zqMl52PSESxecl3qE7zSA",
+    "name": "Neyith",
+    "tag": "The Savagelands",
+    "mana": "RG",
+    "bracket": 2,
+    "commander": "Neyith",
+    "art": "0c1eed0f-9692-44c0-b1ad-afa691165d52",
+    "illustration": "Neyith of the Dire Hunt"
+  },
+  {
+    "id": "Qk2rsAm2dUe7Rw4cgsCITg",
+    "name": "Alela",
+    "tag": "Mystic Manipulation",
+    "mana": "UB",
+    "bracket": 2,
+    "commander": "Alela",
+    "art": "79ba5c35-6e5c-406a-b95f-844d5ec296ab",
+    "illustration": "Alela, Cunning Conqueror"
+  },
+  {
+    "id": "2FGV-CT9zk2CalIKXq3XDw",
+    "name": "Mizzix",
+    "tag": "Experimental Approach",
+    "mana": "UR",
+    "bracket": 4,
+    "commander": "Mizzix",
+    "art": "82f949d0-41a0-4491-9057-bfb2bb20bdb3",
+    "illustration": "Mizzix of the Izmagnus"
+  },
+  {
+    "id": "nUQLzFZwlUCMSye4QNGurA",
+    "name": "Riku",
+    "tag": "Spoiled for Choice",
+    "mana": "URG",
+    "bracket": 3,
+    "commander": "Riku",
+    "art": "21b63544-4c31-4f38-9907-0407719a60b1",
+    "illustration": "Riku of Many Paths"
+  },
+  {
+    "id": "vKJoPz0kHUCC3yr8cKHEoA",
+    "name": "Wayta",
+    "tag": "Belligerent Boot Camp",
+    "mana": "WRG",
+    "bracket": 2,
+    "commander": "Wayta",
+    "art": "04f2d7ee-43a4-48e8-af64-d9fad4b9c5f1",
+    "illustration": "Wayta, Trainer Prodigy"
+  },
+  {
+    "id": "7yKDMuwsLkS1uPoWUFrPIw",
+    "name": "Tayam",
+    "tag": "The Enigma Machine",
+    "mana": "WBG",
+    "bracket": 2,
+    "commander": "Tayam",
+    "art": "05b837a2-5773-4340-87f9-b4d6a43deb27",
+    "illustration": "Tayam, Luminous Enigma"
+  },
+  {
+    "id": "IeoR85AlDkmyR6OtEZNQgA",
+    "name": "Anim Pakal",
+    "tag": "Go Big or Go Gnome",
+    "mana": "WR",
+    "bracket": 3,
+    "commander": "Anim Pakal",
+    "art": "868856b7-8875-43c1-8249-0f8fb2c8319b",
+    "illustration": "Anim Pakal, Thousandth Moon"
+  },
+  {
+    "id": "pHnZMPDdWUuLYVGwcf-McQ",
+    "name": "Isshin",
+    "tag": "Swing for the Heavens",
+    "mana": "WBR",
+    "bracket": 3,
+    "commander": "Isshin",
+    "art": "a062a004-984e-4b62-960c-af7288f7a3e9",
+    "illustration": "Isshin, Two Heavens as One"
+  },
+  {
+    "id": "Ro0f0KRKqUWl6zedxAwkqA",
+    "name": "Ragost",
+    "tag": "Scrambled Eggs",
+    "mana": "WR",
+    "bracket": 2,
+    "commander": "Ragost",
+    "art": "011374c3-f69d-4573-8c32-5bd0fe083d6a",
+    "illustration": "Ragost, Deft Gastronaut"
+  },
+  {
+    "id": "QoNO2p6vG0ab4rQIzap-xw",
+    "name": "Felothar",
+    "tag": "Sandsteppe Phantoms",
+    "mana": "WBG",
+    "bracket": 3,
+    "commander": "Felothar",
+    "art": "2c3549f6-25df-4ea7-84ad-922ccd4af6b2",
+    "illustration": "Felothar the Steadfast"
+  },
+  {
+    "id": "rmxPCFT4Rk-xhpqwbddmHw",
+    "name": "Koma",
+    "tag": "The Infinity Coil",
+    "mana": "UG",
+    "bracket": 2,
+    "commander": "Koma",
+    "art": "b2f23d6f-f2c8-4022-9f46-ba7fda00ef99",
+    "illustration": "Koma, Cosmos Serpent"
+  },
+  {
+    "id": "ZKT0hgw9SEG1SdSJAM2Gbg",
+    "name": "Purphoros",
+    "tag": "Goblin Foundry",
+    "mana": "R",
+    "bracket": 3,
+    "commander": "Purphoros",
+    "art": "4736a2c4-c89c-48db-a104-6303e7e2eee8",
+    "illustration": "Purphoros, God of the Forge"
+  },
+  {
+    "id": "gR9-GNoBjk2OTG1kKonjOQ",
+    "name": "Araumi",
+    "tag": "Drowned Phantoms",
+    "mana": "UB",
+    "bracket": 4,
+    "commander": "Araumi",
+    "art": "48b597dd-f6eb-45da-977d-453e8c1433cc",
+    "illustration": "Araumi of the Dead Tide"
+  },
+  {
+    "id": "ddXljoNzS0KMiyREi2y00Q",
+    "name": "Killian",
+    "tag": "The Pain Painter",
+    "mana": "WB",
+    "bracket": 3,
+    "commander": "Killian",
+    "art": "9f51c115-dc9b-40a4-849d-3fc0c26e5a39",
+    "illustration": "Killian, Ink Duelist"
+  },
+  {
+    "id": "hDT4MeQesE2SiSA3FtB-kw",
+    "name": "Nahiri",
+    "tag": "Thunder-Vault Hunters",
+    "mana": "WR",
+    "bracket": 3,
+    "commander": "Nahiri",
+    "art": "90eb0859-d24e-4703-8930-1cd4ac1fb3b6",
+    "illustration": "Nahiri, Forged in Fury"
+  },
+  {
+    "id": "1qJh8RJg9EaylejKFdZ5eQ",
+    "name": "Deathleaper",
+    "tag": "Terror Blitz",
+    "mana": "RG",
+    "bracket": 4,
+    "commander": "Deathleaper",
+    "art": "9819d50f-aae8-4e92-8dab-01eebace3c1e",
+    "illustration": "Deathleaper, Terror Weapon"
+  },
+  {
+    "id": "-PIjMKqwNUW3tSVj8TUTLQ",
+    "name": "Tannuk",
+    "tag": "Warp Speed",
+    "mana": "R",
+    "bracket": 3,
+    "commander": "Tannuk",
+    "art": "44607ed3-9523-40ac-9f61-0edd011cf762",
+    "illustration": "Tannuk, Steadfast Second"
+  },
+  {
+    "id": "RoAXo-AjekyVC-HAO-RY5A",
+    "name": "Winota",
+    "tag": "Battlefield: Weird Company",
+    "mana": "WR",
+    "bracket": 4,
+    "commander": "Winota",
+    "art": "5dd13a6c-23d3-44ce-a628-cb1c19d777c4",
+    "illustration": "Winota, Joiner of Forces"
+  },
+  {
+    "id": "KaXNZJ-dP0G0BUXr5dp5gw",
+    "name": "Talrand",
+    "tag": "Unstable Evolution",
+    "mana": "U",
+    "bracket": 3,
+    "commander": "Talrand",
+    "art": "1be3ed47-072e-481a-b3d9-dc232ac4b24f",
+    "illustration": "Talrand, Sky Summoner"
+  },
+  {
+    "id": "m50jrsJNTUWeauVWoB1cCQ",
+    "name": "Olivia",
+    "tag": "The Red Wedding",
+    "mana": "BR",
+    "bracket": 4,
+    "commander": "Olivia",
+    "art": "301dacc9-ef92-4515-b907-a70d6c3fd73e",
+    "illustration": "Olivia, Crimson Bride"
+  },
+  {
+    "id": "ekZkD5eIMkuxckznykEIwQ",
+    "name": "General Ferrous",
+    "tag": "No Rust for the Wicked",
+    "mana": "WR",
+    "bracket": 2,
+    "commander": "General Ferrous",
+    "art": "600dca0f-5964-45e7-86df-f16a5b4a0106",
+    "illustration": "General Ferrous Rokiric"
+  },
+  {
+    "id": "7CfigNlHlUCduSzKDnXTfg",
+    "name": "Kykar Polymorph",
+    "tag": "Nimbus Mirage",
+    "mana": "WUR",
+    "bracket": 3,
+    "commander": "Kykar",
+    "art": "fdb034c8-bae0-4f66-98f1-1b3cdc072f17",
+    "illustration": "Kykar, Wind's Fury"
+  },
+  {
+    "id": "H7rx-wZUQEmp2qttN603Ow",
+    "name": "Sarkhan",
+    "tag": "Draconic Dominion",
+    "mana": "UR",
+    "bracket": 4,
+    "commander": "Sarkhan",
+    "art": "49d64e6b-563f-486c-ba04-4a254a9a971d",
+    "illustration": "Sarkhan, Soul Aflame"
+  },
+  {
+    "id": "CrLWgHKpoEytBFHX8zMrog",
+    "name": "Ria Ivor",
+    "tag": "On Second Thought, I Just Mite",
+    "mana": "WB",
+    "bracket": 3,
+    "commander": "Ria Ivor",
+    "art": "f7531ed3-235f-4368-98a8-e4e1947c53fb",
+    "illustration": "Ria Ivor, Bane of Bladehold"
+  },
+  {
+    "id": "Gs0PFfIQQkyKPVtexb_IHA",
+    "name": "Okinec Ahau",
+    "tag": "Sovereign Slime",
+    "mana": "WG",
+    "bracket": 2,
+    "commander": "Okinec Ahau",
+    "art": "70c75aa7-e2f9-4a69-8086-c982019ca714",
+    "illustration": "Sovereign Okinec Ahau"
+  },
+  {
+    "id": "1ZMqksCC9Uu_Q8AXdpU_hg",
+    "name": "High Perfect Morcant",
+    "tag": "Plague Perfection",
+    "mana": "BG",
+    "bracket": 4,
+    "commander": "High Perfect Morcant",
+    "art": "dfe7b8bf-c150-4be0-aef4-e8bb6f09787a",
+    "illustration": "High Perfect Morcant"
+  },
+  {
+    "id": "JY_PS7opak2hNo-bGYq1Gw",
+    "name": "Fumulus",
+    "tag": "Insectoid Incursion",
+    "mana": "B",
+    "bracket": 3,
+    "commander": "Fumulus",
+    "art": "ee5e47c2-7648-4218-b42c-ed9650e12914",
+    "illustration": "Fumulus, the Infestation"
+  },
+  {
+    "id": "Wwp5vDCvMUyFCxOdAXcHzw",
+    "name": "Vehicles",
+    "tag": "Kykar's KyCars",
+    "mana": "WUR",
+    "bracket": 2,
+    "commander": "Kykar",
+    "art": "fdb034c8-bae0-4f66-98f1-1b3cdc072f17",
+    "illustration": "Kykar, Wind's Fury"
+  },
+  {
+    "id": "lpgVVphZnkKngkXPxd_a1w",
+    "name": "Ingris Stingerquill",
+    "tag": "This Might Sting a Bit",
+    "mana": "BR",
+    "bracket": 2,
+    "commander": "Ingris Stingerquill",
+    "art": "6471b135-33a8-4005-9a07-ebb74e0bf145",
+    "illustration": "Ingris Stingerquill"
+  },
+  {
+    "id": "z0i45yogS0-nD1Iztaa07w",
+    "name": "Altaïr",
+    "tag": "Assassin's Creed Bloodlines",
+    "mana": "WBR",
+    "bracket": 2,
+    "commander": "Altaïr",
+    "art": "358026de-ab7c-4a17-8cac-cfbee391b127",
+    "illustration": "Altaïr Ibn-La'Ahad"
+  },
+  {
+    "id": "oWAI1jUteE6zDHcZIvhHMA",
+    "name": "Go-Shintai",
+    "tag": "Kamical Devotion",
+    "mana": "WUBRG",
+    "bracket": 2,
+    "commander": "Go-Shintai",
+    "art": "9476fe67-d2d3-4835-8ba6-2a17d18cc141",
+    "illustration": "Go-Shintai of Life's Origin"
+  },
+  {
+    "id": "mI_vWjhgfE-97YKa-dZnUA",
+    "name": "Kastral",
+    "tag": "The Bird is the Word",
+    "mana": "WU",
+    "bracket": 2,
+    "commander": "Kastral",
+    "art": "ebf68793-22a2-4a59-9d37-6791584edca1",
+    "illustration": "Kastral, the Windcrested"
+  },
+  {
+    "id": "nCahzseiK0Cc78N61XdjSg",
+    "name": "Dragonhawk",
+    "tag": "Flame Forecast",
+    "mana": "R",
+    "bracket": 3,
+    "commander": "Dragonhawk",
+    "art": "8659789c-6a2c-439f-a348-b9b1b06c55b8",
+    "illustration": "Dragonhawk, Fate's Tempest"
+  },
+  {
+    "id": "iGRJkz-wdEKSVPkAe1KqGg",
+    "name": "Ognis",
+    "tag": "Riveteer Revolution",
+    "mana": "BRG",
+    "bracket": 4,
+    "commander": "Ognis",
+    "art": "636058c3-bacc-4a66-8988-832ab0cc9be6",
+    "illustration": "Ognis, the Dragon's Lash"
+  },
+  {
+    "id": "iAB87p_2OkmnWFawig0ocg",
+    "name": "Zinnia",
+    "tag": "Wind-Up Factory",
+    "mana": "WUR",
+    "bracket": 2,
+    "commander": "Zinnia",
+    "art": "dfe36901-5841-4942-8b61-c273111f715e",
+    "illustration": "Zinnia, Valley's Voice"
+  },
+  {
+    "id": "vbFGtfKRA0iSpzuslTP0rw",
+    "name": "Yarok Landfall",
+    "tag": "Bala Ged National Park",
+    "mana": "UBG",
+    "bracket": 3,
+    "commander": "Yarok",
+    "art": "c08a2da8-3ce7-4e0d-bdb0-81b6cdf3126a",
+    "illustration": "Yarok, the Desecrated"
+  },
+  {
+    "id": "9utzXhHjokS7hGsmZTiT1A",
+    "name": "Primo",
+    "tag": "Oozbekistan",
+    "mana": "UG",
+    "bracket": 2,
+    "commander": "Primo",
+    "art": "a2d14b99-15e2-4e96-89a2-7e0ee5dc059f",
+    "illustration": "Primo, the Unbounded"
+  },
+  {
+    "id": "di2jXsgcaESDenNTHPcOrA",
+    "name": "Pantlaza",
+    "tag": "Sunforged Raptor",
+    "mana": "WRG",
+    "bracket": 2,
+    "commander": "Pantlaza",
+    "art": "2524645e-b066-4351-885b-10faa8d819d7",
+    "illustration": "Pantlaza, Sun-Favored"
+  },
+  {
+    "id": "MmlzxGOVXUW57fJSvVCJiQ",
+    "name": "Y'shtola",
+    "tag": "Endless Night",
+    "mana": "WUB",
+    "bracket": 3,
+    "commander": "Y'shtola",
+    "art": "c7f2c2d5-e052-49e8-b5de-712858c2ea78",
+    "illustration": "Y'shtola, Night's Blessed"
+  },
+  {
+    "id": "aHQE5jrf7k6WjS-cL9bcaQ",
+    "name": "Rith",
+    "tag": "Fight or Flight, Why Not Both?",
+    "mana": "WRG",
+    "bracket": 2,
+    "commander": "Rith",
+    "art": "ac148784-b7b6-4aae-bffb-a4cf09f56971",
+    "illustration": "Rith, Liberated Primeval"
+  },
+  {
+    "id": "Cnl84Dh98EmIq6LpRsv-oA",
+    "name": "Lorehold",
+    "tag": "Saw it Coming",
+    "mana": "WR",
+    "bracket": 3,
+    "commander": "Lorehold",
+    "art": "71a6701f-40f1-43ef-bff5-a5907fd67cd6",
+    "illustration": "Lorehold, the Historian"
+  },
+  {
+    "id": "kn70kHMcKk6GMaY72w9cmA",
+    "name": "Avacyn, Angel of Horror",
+    "tag": "Sinister Servitude",
+    "mana": "B",
+    "bracket": 4,
+    "commander": "Avacyn, Angel of Horror",
+    "art": "ff65f46b-0f82-49b8-93b9-7ac0243ce941",
+    "illustration": "Avacyn, Angel of Horror"
+  },
+  {
+    "id": "8X1tSxZGd0Cj9dAdTVTw1Q",
+    "name": "Ziatora",
+    "tag": "Working-Class Dragons",
+    "mana": "BRG",
+    "bracket": 2,
+    "commander": "Ziatora",
+    "art": "ba4fa4c8-f09f-4d97-a7d1-1b93caf7d4f9",
+    "illustration": "Ziatora, the Incinerator"
+  },
+  {
+    "id": "7OStFnDIXkGYOMIXQCTAKQ",
+    "name": "Katilda",
+    "tag": "Too Human",
+    "mana": "WG",
+    "bracket": 3,
+    "commander": "Katilda",
+    "art": "673cd775-d417-4652-a91d-825ad5c89e8a",
+    "illustration": "Katilda, Dawnhart Prime"
+  },
+  {
+    "id": "DvQN9d-Qu0u7hbTTwpbajQ",
+    "name": "Mu Yanling",
+    "tag": "Turbocharged Typhoon",
+    "mana": "U",
+    "bracket": 2,
+    "commander": "Mu Yanling",
+    "art": "76423446-d62f-4cc5-a23a-3175be88bd73",
+    "illustration": "Mu Yanling, Wind Rider"
+  },
+  {
+    "id": "n27nspnjyUOFHvDh_sIpMA",
+    "name": "Baba Lysaga",
+    "tag": "Let 'Em Cook!",
+    "mana": "BG",
+    "bracket": 4,
+    "commander": "Baba Lysaga",
+    "art": "2ef42c3f-f22e-4e99-adb0-9e8f8d442347",
+    "illustration": "Baba Lysaga, Night Witch"
+  },
+  {
+    "id": "gABl-eHxS0axyFvKJqgjrQ",
+    "name": "Calamity",
+    "tag": "Infernal Specters",
+    "mana": "R",
+    "bracket": 3,
+    "commander": "Calamity",
+    "art": "e7a70f5a-2056-4c26-b6ea-9f751b5d0d8c",
+    "illustration": "Calamity, Galloping Inferno"
+  },
+  {
+    "id": "-yBaDfRVHkC4aOlCSrElmQ",
+    "name": "The Ur-Dragon",
+    "tag": "Progenitor of Fire",
+    "mana": "WUBRG",
+    "bracket": 3,
+    "commander": "The Ur-Dragon",
+    "art": "10d42b35-844f-4a64-9981-c6118d45e826",
+    "illustration": "The Ur-Dragon"
+  },
+  {
+    "id": "i7EuPiKQiUK5HI2vok2TuQ",
+    "name": "Gishath",
+    "tag": "The Threefold Sun",
+    "mana": "WRG",
+    "bracket": 3,
+    "commander": "Gishath",
+    "art": "bc4a65de-23b5-48f0-b8b7-94608eaced3e",
+    "illustration": "Gishath, Sun's Avatar"
+  },
+  {
+    "id": "p5-O15uRq0a7NQIjf4A7bg",
+    "name": "Kwia Vigorbloom",
+    "tag": "Lotus Emporium",
+    "mana": "WG",
+    "bracket": 3,
+    "commander": "Kwia Vigorbloom",
+    "art": "2d6ff182-a853-4898-895b-072c89324ca7",
+    "illustration": "Kwia Vigorbloom"
+  },
+  {
+    "id": "2ku5G_0or0OKkOYVP24gIQ",
+    "name": "Lita",
+    "tag": "Zesty Zeppelins",
+    "mana": "W",
+    "bracket": 2,
+    "commander": "Lita",
+    "art": "f3a5a044-d474-43f4-95a9-e67808908e6c",
+    "illustration": "Lita, Mechanical Engineer"
+  },
+  {
+    "id": "iiqnyxZzckSlhk4HmACvkg",
+    "name": "Ratadrabik",
+    "tag": "The Carnage Syphon",
+    "mana": "WB",
+    "bracket": 2,
+    "commander": "Ratadrabik",
+    "art": "9315812d-03e8-4eb4-a693-e7adf281f7fb",
+    "illustration": "Ratadrabik of Urborg"
+  },
+  {
+    "id": "bOiOSIj3KUCnpD9wiN7xgQ",
+    "name": "Kogla",
+    "tag": "The Beast Titan",
+    "mana": "G",
+    "bracket": 2,
+    "commander": "Kogla",
+    "art": "3c35ca79-eb72-427a-a8ed-404b2214389a",
+    "illustration": "Kogla, the Titan Ape"
+  },
+  {
+    "id": "_IrjHL8pwEuKlSzrkJdXJw",
+    "name": "Ganax",
+    "tag": "Feywild Firestorm",
+    "mana": "UR",
+    "bracket": 2,
+    "commander": "Ganax",
+    "art": "9f5bb319-29b2-4a7c-82e9-f8b5e47909a1",
+    "illustration": "Ganax, Astral Hunter"
+  },
+  {
+    "id": "x0mgQztJNEyZCcx0_q47ww",
+    "name": "Kamiz",
+    "tag": "Plaguespreader Protocol",
+    "mana": "WUB",
+    "bracket": 3,
+    "commander": "Kamiz",
+    "art": "74b8ae28-e169-46be-8180-ebdaf80efd81",
+    "illustration": "Kamiz, Obscura Oculus"
+  },
+  {
+    "id": "L4yTkY34m0mxXiFAc5rvEQ",
+    "name": "Dragonhawk",
+    "tag": "Flame Forecast v2",
+    "mana": "R",
+    "bracket": 3,
+    "commander": "Dragonhawk",
+    "art": "8659789c-6a2c-439f-a348-b9b1b06c55b8",
+    "illustration": "Dragonhawk, Fate's Tempest"
+  },
+  {
+    "id": "AIXL7Kk0OUmjb7a2Uu9d4A",
+    "name": "Shiko and Narset",
+    "tag": "Two for the Money",
+    "mana": "WUR",
+    "bracket": 3,
+    "commander": "Shiko and Narset",
+    "art": "5a42fc7d-52ac-4e95-9e04-8f8fa7f687c8",
+    "illustration": "Shiko and Narset, Unified"
+  },
+  {
+    "id": "eAqhgV_VGkKbnlOxC-3yQg",
+    "name": "Nogi",
+    "tag": "Bathe in Dragonfire",
+    "mana": "R",
+    "bracket": 2,
+    "commander": "Nogi",
+    "art": "86e576f2-8f9f-4bbf-85c4-b99ecb665412",
+    "illustration": "Nogi, Draco-Zealot"
+  },
+  {
+    "id": "SjP9kMOLvEOnEyDnZW63Gw",
+    "name": "The Muckslinger Gang",
+    "tag": "Running A Muck",
+    "mana": "BRG",
+    "bracket": 3,
+    "commander": "The Muckslinger Gang",
+    "art": "99e4f6ac-c998-4ab3-a554-0503b16e936e",
+    "illustration": "The Muckslinger Gang"
+  },
+  {
+    "id": "YWz44oaA1U6HCUjZgWnr7A",
+    "name": "Sahir",
+    "tag": "A Small Recurring Fee",
+    "mana": "B",
+    "bracket": 3,
+    "commander": "Sahir",
+    "art": "87e0781e-7e69-4914-8387-b34190187401",
+    "illustration": "Sahir, Visitor in Darkness"
+  },
+  {
+    "id": "fj64riFUOUGpB7MgA3-90g",
+    "name": "Jaws",
+    "tag": "Crush Depth",
+    "mana": "R",
+    "bracket": 3,
+    "commander": "Jaws",
+    "art": "c6d16a9e-98c0-46e0-987c-f0de0915a204",
+    "illustration": "Jaws, Relentless Predator"
+  },
+  {
+    "id": "16OsU6m1Q0WoIeSIIFqGew",
+    "name": "Emperor of Palamecia",
+    "tag": "4Casting a Heatwave",
+    "mana": "UR",
+    "bracket": 3,
+    "commander": "Emperor of Palamecia",
+    "art": "3d75e8fd-6139-4b10-9ce3-195b47d72e0c",
+    "illustration": "The Emperor of Palamecia // The Lord Master of Hell"
+  },
+  {
+    "id": "MMxnKYtkHUWrxhhxgf9b1w",
+    "name": "Ojer Axonil",
+    "tag": "Somebody Get These Pingers Out of Here",
+    "mana": "R",
+    "bracket": 3,
+    "commander": "Ojer Axonil",
+    "art": "50f8e2b6-98c7-4f28-bb39-e1fbe841f1ee",
+    "illustration": "Ojer Axonil, Deepest Might // Temple of Power"
+  },
+  {
+    "id": "Bkv3PgCTM0i6wNJXr7V2jQ",
+    "name": "Denzilore",
+    "tag": "Fatehold Intelligence Agency",
+    "mana": "WU",
+    "bracket": 2,
+    "commander": "Denzilore",
+    "art": "986f9e98-9d8d-428b-9187-860745cf3269",
+    "illustration": "Denzilore Fatehold"
+  },
+  {
+    "id": "oacWkCOgMEujf9s3RZFtcg",
+    "name": "Eshki",
+    "tag": "Tarkir Sixers",
+    "mana": "URG",
+    "bracket": 3,
+    "commander": "Eshki",
+    "art": "ff9aa863-8773-452d-946c-ae334c632e11",
+    "illustration": "Eshki, Temur's Roar"
+  },
+  {
+    "id": "8k7t_snBB0-F7IJLN_EyvQ",
+    "name": "Raph & Mikey",
+    "tag": "Put me in, Coach",
+    "mana": "RG",
+    "bracket": 4,
+    "commander": "Raph & Mikey",
+    "art": "8795fba4-0ff3-4c04-a81c-60408608a00c",
+    "illustration": "Raph & Mikey, Troublemakers"
+  },
+  {
+    "id": "eaYVceAqakal3q79ca9lTg",
+    "name": "Kor, Cause of Vengeance",
+    "tag": "Kortisol Spike",
+    "mana": "WBR",
+    "bracket": 2,
+    "commander": "Kor, Cause of Vengeance",
+    "art": "9e4364a4-6dac-4eea-be75-9f8ce1b3e334",
+    "illustration": "Kor, Cause of Vengeance"
+  },
+  {
+    "id": "6CxBdf-3IEW0m0OBRKO1KA",
+    "name": "Lorehold",
+    "tag": "A Historical Approach",
+    "mana": "WR",
+    "bracket": 2,
+    "commander": "Lorehold",
+    "art": "523d8fe6-1efd-4278-82fe-ea4517e6665c",
+    "illustration": "Velomachus Lorehold"
+  },
+  {
+    "id": "-228-6x49ESUVDLIuOWmuw",
+    "name": "Glissa",
+    "tag": "Final Phyresis",
+    "mana": "BG",
+    "bracket": 2,
+    "commander": "Glissa",
+    "art": "682b1b62-338a-49d1-9d4e-2d8ee2e6fc76",
+    "illustration": "Glissa Sunslayer"
+  },
+  {
+    "id": "mUguGLG0hEWwPgkTvunRLA",
+    "name": "Miirym",
+    "tag": "Scaled Sentinels",
+    "mana": "URG",
+    "bracket": 4,
+    "commander": "Miirym",
+    "art": "a934590b-5c70-4f07-af67-fbe817a99531",
+    "illustration": "Miirym, Sentinel Wyrm"
+  },
+  {
+    "id": "bTgY9FnRHEiqFazBszNeUQ",
+    "name": "Bumi",
+    "tag": "Tectonic Terror",
+    "mana": "RG",
+    "bracket": 3,
+    "commander": "Bumi",
+    "art": "b20a5185-7e31-4fc9-be11-9423bfc389bf",
+    "illustration": "Bumi, Unleashed"
+  },
+  {
+    "id": "23sxKdRF_kis1ZzWLlCASQ",
+    "name": "Aerid Konstrari",
+    "tag": "Heartwood Hysteria",
+    "mana": "RG",
+    "bracket": 3,
+    "commander": "Aerid Konstrari",
+    "art": "f17d2792-b075-4c47-ad38-e7a7eaee5f8c",
+    "illustration": "Aerid Konstrari"
+  },
+  {
+    "id": "EecKBtlAAkSTTx_uPSb3Bw",
+    "name": "Bello Vehicles",
+    "tag": "Grand Theft Raccoon",
+    "mana": "RG",
+    "bracket": 2,
+    "commander": "Bello",
+    "art": "31e4b7a1-b377-49d2-a92e-4bcb0db35f16",
+    "illustration": "Bello, Bard of the Brambles"
+  }
+]

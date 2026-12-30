@@ -6,7 +6,7 @@
     <title>Commander Roulette</title>
     <meta
       name="description"
-      content="Roll a colour identity and an EDHREC tag for your next Commander deck. Play solo or challenge your pod."
+      content="Spin for a Moxfield deck or roll a deckbuilding challenge. Play solo or challenge your pod."
     />
     <link rel="stylesheet" href="style.css" />
   </head>
@@ -20,6 +20,10 @@
       </nav>
     </header>
     <main>
+      <div class="modes">
+        <button id="challenge">Challenge Roulette</button
+        ><button id="decks">Deck Roulette</button>
+      </div>
       <div class="tabs">
         <button id="solo">Solo</button><button id="group">Group</button
         ><button id="daily">☼ Daily</button>
@@ -34,6 +38,7 @@
           </select></label
         ><label
           >Players<select id="size">
+            <option value="1" hidden>Solo</option>
             <option>2</option>
             <option>3</option>
             <option selected>4</option>
@@ -43,6 +48,36 @@
         >
         <div id="players"></div>
       </form>
+      <div id="deckTools" hidden>
+        <label
+          >Pod bracket
+          <select id="bracket">
+            <option value="">Random</option>
+            <option value="2">2 · 40 decks</option>
+            <option value="3" selected>3 · 50 decks</option>
+            <option value="4">4 · 24 decks</option>
+          </select></label
+        >
+        <label
+          >Rerolls each
+          <select id="deckLimit"></select
+        ></label>
+      </div>
+      <section id="stage" hidden>
+        <div class="dial">
+          <canvas
+            id="wheel"
+            width="1200"
+            height="1200"
+            aria-hidden="true"
+          ></canvas>
+          <div class="hub">
+            <small id="tier"></small><strong id="hubText"></strong>
+          </div>
+        </div>
+        <div id="call" role="status"></div>
+        <button id="skip" hidden>Skip animation</button>
+      </section>
       <div id="tools">
         <select aria-label="Difficulty" id="mode">
           <option>Random</option>
@@ -60,7 +95,11 @@
         ><button id="save">☆ Favourite</button>
       </div>
       <div id="notice" role="status"></div>
-      <footer>
+      <footer id="deckFoot" hidden>
+        114 non-budget decks · Brackets from Moxfield · Art via Scryfall<br />Art
+        is illustrative where titles are ambiguous. Use nicknames when sharing.
+      </footer>
+      <footer id="challengeFoot">
         Tag data from <a href="https://edhrec.com/tags">EDHREC</a> ·
         <span id="stamp"></span><br />Independent fan project · Choose your own
         commander
