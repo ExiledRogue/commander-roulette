@@ -84,3 +84,53 @@ test("stable daily and portable snapshot", () => {
   );
   assert.throws(() => decode("#v1=bad"));
 });
+import {
+  assign,
+  chooseBracket,
+  snapshot,
+  deckLink,
+  readPod,
+} from "./wheel.mjs";
+import { readFileSync as readDecks } from "node:fs";
+import { test as deckTest } from "node:test";
+import strict from "node:assert/strict";
+const decks = JSON.parse(readDecks(new URL("./decks.json", import.meta.url)));
+deckTest("Non-budget deck catalogue", () => {
+  strict.deepEqual(
+    [2, 3, 4].map((n) => decks.filter((d) => d.bracket === n).length),
+    [40, 50, 24],
+  );
+  strict.equal(new Set(decks.map((d) => d.id)).size, 114);
+  for (const d of decks) {
+    strict.match(d.id, /^[\w-]{22}$/);
+    strict.match(d.art, /^[\da-f-]{36}$/);
+    strict.match(d.mana, /^[WUBRGC]+$/);
+  }
+});
+deckTest(
+  "A pod shares one bracket and a reroll replaces just one commander",
+  () => {
+    for (const value of ["", "2", "3", "4"])
+      for (let i = 0; i < 60; i++) {
+        const b = chooseBracket(value);
+        const { rows } = assign(decks, b, 6);
+        const next = assign(decks, b, 6, rows, i % 6).rows;
+        strict.equal(
+          new Set([...rows, next[i % 6]].map((d) => d.commander)).size,
+          7,
+        );
+        next.forEach((d, j) => {
+          strict.equal(d.bracket, b);
+          if (j !== i % 6) strict.equal(d, rows[j]);
+        });
+      }
+  },
+);
+deckTest("Share names and deck IDs only", () => {
+  const s = snapshot(["Jo & Æ", "Lee"], assign(decks, 3, 2).rows);
+  strict.deepEqual(readPod(deckLink(s, ""), decks), s);
+  strict.throws(() =>
+    readPod(deckLink(snapshot(s.names, [s.rows[0], s.rows[0]]), ""), decks),
+  );
+  strict.throws(() => readPod("#pod=bad", decks));
+});

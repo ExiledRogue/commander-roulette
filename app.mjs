@@ -1,9 +1,25 @@
 import {
+  assign,
+  chooseBracket,
+  deckLink,
+  readPod,
+  paint,
+  snapshot,
+} from "./wheel.mjs";
+let decks,
+  spinning = false,
+  animation,
+  skip = false;
+const isDeck = () => tab === "decks" || !!state?.decks;
+const party = () => tab === "group" || tab === "decks";
+const link = (s, url = base) =>
+  s.decks ? deckLink(s, url) : challengeLink(s, url);
+import {
   pool,
   draw,
   daily,
   decode,
-  link,
+  link as challengeLink,
   message,
   rating,
   category,
@@ -42,10 +58,13 @@ let db,
   history = [],
   favourites = [];
 const format = () => (tab === "group" ? $("format").value : "free");
-const count = () => (tab === "group" ? Number($("size").value) : 1);
+const count = () => (party() ? Number($("size").value) : 1);
 const base = location.href.split(/[?#]/)[0];
 const fixed = () => tab === "daily" || tab === "shared";
-const limit = () => opts.limit ?? Infinity;
+const limit = () =>
+  isDeck()
+    ? Number($("deckLimit").value || Infinity)
+    : (opts.limit ?? Infinity);
 function store() {
   try {
     localStorage.setItem("roulette1", JSON.stringify({ history, favourites }));
@@ -87,11 +106,19 @@ function players() {
   }
 }
 const names = () =>
-  tab === "group"
+  party()
     ? [...$("players").children].map((x) => x.value.trim() || x.placeholder)
     : [""];
 function switchTo(next, snapshot) {
+  if (spinning) {
+    skip = true;
+    animation?.finish();
+    spinning = false;
+  }
   tab = next;
+  $("size").options[0].hidden = tab !== "decks";
+  if (tab === "group" && $("size").value === "1") $("size").value = "4";
+
   state = snapshot;
   spent = Array(count()).fill(0);
   locks = spent.map(() => ({}));
@@ -101,11 +128,36 @@ function switchTo(next, snapshot) {
       names: [""],
       rows: [daily(db)],
     };
-  if (next === "group") players();
+  if (party()) players();
+  $("challenge").classList.toggle("active", !isDeck());
+  $("decks").classList.toggle("active", isDeck());
+  document.querySelector(".tabs").hidden = isDeck();
+  $("challengeFoot").hidden = isDeck();
+  $("deckFoot").hidden = !isDeck();
+  $("format").parentElement.hidden = isDeck();
+  $("deckTools").hidden = tab !== "decks";
+  $("stage").hidden = tab !== "decks";
+  if (tab === "decks") {
+    const bracket = Number($("bracket").value);
+    const choices = decks.filter((d) => !bracket || d.bracket === bracket);
+    paint(
+      $("wheel"),
+      bracket
+        ? choices
+        : Array.from({ length: 24 }, (_, i) => ({
+            commander: "Bracket " + (2 + (i % 3)),
+          })),
+    );
+    $("tier").textContent = bracket ? "Bracket " + bracket : "Random";
+    $("hubText").textContent = choices.length + " decks";
+    $("call").textContent = bracket
+      ? "One unique commander per player"
+      : "One random bracket for the whole pod";
+  }
   for (const id of ["solo", "group", "daily"])
     $(id).classList.toggle("active", id === tab);
-  $("tools").hidden = fixed();
-  $("party").hidden = tab !== "group";
+  $("tools").hidden = fixed() || isDeck();
+  $("party").hidden = !party();
   $("error").textContent = "";
   $("notice").textContent = "";
   render();
@@ -170,7 +222,22 @@ const gems = {
 };
 function card(r, i) {
   const el = add($("results"), "article");
-  add(el, "div", "", "orbit");
+  if (isDeck()) {
+    el.classList.add("winner");
+    const image = add(el, "img");
+    image.alt = r.illustration;
+    image.width = 626;
+    image.height = 175;
+    image.onerror = () => (image.hidden = true);
+    image.src =
+      "https://cards.scryfall.io/art_crop/front/" +
+      r.art[0] +
+      "/" +
+      r.art[1] +
+      "/" +
+      r.art +
+      ".jpg";
+  } else add(el, "div", "", "orbit");
   add(el, "div", state?.names[i] || "Colour identity", "caption");
   const row = add(el, "div", "", "mana");
   for (const m of r?.mana || "WUBRG") {
@@ -179,6 +246,24 @@ function card(r, i) {
     gem.title = name;
     gem.setAttribute("aria-label", name);
     gem.style.setProperty("--gem", colour);
+  }
+  if (isDeck()) {
+    add(el, "h2", r.tag);
+    add(el, "p", r.name + " · Bracket " + r.bracket);
+    const a = add(el, "a", "Open on Moxfield ↗");
+    a.href = "https://moxfield.com/decks/" + r.id;
+    a.target = "_blank";
+    a.rel = "noreferrer";
+    if (!fixed() && !spinning) {
+      const remain = limit() - spent[i];
+      const b = button(
+        el,
+        "Reroll" + (isFinite(remain) ? " · " + remain + " left" : ""),
+        () => spin(i),
+      );
+      b.disabled = remain <= 0;
+    }
+    return;
   }
   if (!r) {
     add(
@@ -251,12 +336,22 @@ function render() {
     : "";
   $("subtitle").hidden = !fixed();
   if (state) state.rows.forEach(card);
-  else card();
+  else if (!isDeck()) card();
   const b = $("roll");
   b.hidden = false;
   b.disabled = false;
   b.onclick = () => roll();
-  if (!state)
+  if (isDeck()) {
+    b.textContent = fixed()
+      ? "Spin your own"
+      : state
+        ? "New draw"
+        : count() === 1
+          ? "Spin for a deck"
+          : "Spin for the pod";
+    b.onclick = () => (state ? start("decks") : spin());
+    $("stage").hidden = !!state;
+  } else if (!state)
     b.textContent = tab === "group" ? "Roll for everyone" : "⚄  Roll challenge";
   else if (fixed() || (tab === "group" && format() !== "mirror")) {
     b.textContent = fixed() ? "Roll your own" : "New group challenge";
@@ -269,7 +364,11 @@ function render() {
       : "☆ Favourite";
 }
 function start(id) {
-  window.history.replaceState(null, "", base);
+  window.history.replaceState(
+    null,
+    "",
+    base + (id === "decks" ? "#decks" : ""),
+  );
   switchTo(id);
 }
 function openSaved(s) {
@@ -278,7 +377,14 @@ function openSaved(s) {
 }
 function hash() {
   try {
-    switchTo("shared", decode(location.hash));
+    if (location.hash === "#decks" && decks) switchTo("decks");
+    else
+      switchTo(
+        "shared",
+        location.hash.startsWith("#pod=")
+          ? readPod(location.hash, decks)
+          : decode(location.hash),
+      );
   } catch {
     switchTo("solo");
     $("error").textContent = "This shared challenge link is incomplete.";
@@ -293,6 +399,17 @@ async function copy(value) {
   }
 }
 function bind() {
+  $("deckLimit").replaceChildren(
+    ...[...$("limit").options].map((o) => o.cloneNode(true)),
+  );
+  $("challenge").onclick = () => {
+    if (isDeck()) start("solo");
+  };
+  $("decks").onclick = () => {
+    if (tab !== "decks") start("decks");
+  };
+  $("bracket").onchange = $("deckLimit").onchange = () => switchTo("decks");
+
   for (const id of ["solo", "group", "daily"]) $(id).onclick = () => start(id);
   for (const id of ["size", "format", "mode"])
     $(id).onchange = () => switchTo(tab);
@@ -377,6 +494,12 @@ function bind() {
 }
 try {
   db = await (await fetch("catalogue.json")).json();
+  try {
+    decks = await (await fetch("decks.json")).json();
+  } catch {
+    $("decks").disabled = true;
+    $("decks").textContent = "Decks unavailable";
+  }
   $("stamp").textContent = db.date;
   try {
     ({ history, favourites } = JSON.parse(
@@ -397,3 +520,79 @@ try {
   $("error").textContent = "Could not load the catalogue. Please refresh.";
   console.error(e);
 }
+
+function busy(on) {
+  spinning = on;
+  for (const el of document.querySelectorAll(
+    ".modes, #party, #deckTools, #history, #results",
+  ))
+    el.inert = on;
+  $("skip").hidden = !on;
+  $("roll").hidden = on;
+  $("share").hidden = on || !state;
+}
+async function spin(index = 0) {
+  if (spinning || fixed() || (state && spent[index] >= limit())) return;
+  const bracket = state?.rows[0].bracket ?? chooseBracket($("bracket").value);
+  const labels = names();
+  const { rows, turns } = assign(decks, bracket, count(), state?.rows, index);
+  const previous = state;
+  skip = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  busy(true);
+  $("notice").textContent = "";
+  $("stage").hidden = false;
+  $("tier").textContent = "Bracket " + bracket;
+  $("stage").scrollIntoView({ block: "center" });
+  try {
+    for (const { choices, winner, index: i } of turns) {
+      if (skip) break;
+      paint($("wheel"), choices);
+      $("hubText").textContent = labels[i];
+      $("call").textContent =
+        "Drawing for " + labels[i] + " · " + (i + 1) + " / " + count();
+      const angle = 1440 - (360 * choices.indexOf(winner)) / choices.length;
+      animation = $("wheel").animate(
+        [
+          { transform: "rotate(0deg)" },
+          { transform: "rotate(" + angle + "deg)" },
+        ],
+        {
+          duration: 2100,
+          easing: "cubic-bezier(.12,.62,.21,1)",
+          fill: "forwards",
+        },
+      );
+      play();
+      await animation.finished;
+      if (!spinning) return;
+      $("hubText").textContent = winner.commander;
+      $("call").textContent = labels[i] + " · " + winner.tag;
+      if (!skip) {
+        const pause = $("call").animate(
+          [{ opacity: 0.4 }, { opacity: 1 }],
+          900,
+        );
+        animation = pause;
+        await pause.finished;
+      }
+      if (!spinning) return;
+      for (const a of $("wheel").getAnimations()) a.cancel();
+    }
+    if (previous) spent[index]++;
+    state = snapshot(labels, rows);
+    remember();
+  } finally {
+    busy(false);
+    for (const a of $("wheel").getAnimations()) a.cancel();
+    render();
+  }
+  if (state?.decks) {
+    const cards = $("results").children;
+    cards[index].scrollIntoView({ block: "center" });
+    for (const t of turns) cards[t.index].classList.add("spin");
+  }
+}
+$("skip").onclick = () => {
+  skip = true;
+  animation?.finish();
+};

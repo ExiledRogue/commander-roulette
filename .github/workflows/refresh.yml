@@ -27,7 +27,7 @@ jobs:
           git add catalogue.json
           git diff --cached --quiet || git commit -m "Refresh EDHREC tag counts"
           git push
-      - run: mkdir public && cp index.html style.css app.mjs engine.mjs catalogue.json public/
+      - run: mkdir public && cp index.html style.css app.mjs engine.mjs wheel.mjs decks.json catalogue.json public/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./public
